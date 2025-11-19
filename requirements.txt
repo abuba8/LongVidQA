@@ -1,0 +1,13 @@
+ffmpeg-python
+yt_dlp
+sentence-transformers
+faiss-cpu
+open_clip_torch
+openai-whisper
+scenedetect
+numpy
+pandas
+torch
+opencv-python
+tqdm
+Pillow
